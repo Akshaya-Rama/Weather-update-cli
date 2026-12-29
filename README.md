@@ -27,7 +27,7 @@ No third-party packages are required.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/realtime-weather-cli.git
+git clone [https://github.com/<your-username>/realtime-weather-cli.git](https://github.com/Akshaya-Rama/Weather-update-cli.git)
 cd realtime-weather-cli
 ```
 
