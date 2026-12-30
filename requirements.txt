@@ -1,2 +1,1 @@
-# No external dependencies required.
-# This application uses only the Python 3 standard library (urllib, json, sys).
+python-dotenv>=1.0.0
